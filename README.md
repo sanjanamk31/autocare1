@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AutoCare – Your Ride, Our Care
 
 A full-stack motorcycle e-commerce and service booking platform built with Node.js, Express, JWT authentication, bcryptjs, and a normalized MySQL schema.
@@ -43,3 +44,6 @@ A full-stack motorcycle e-commerce and service booking platform built with Node.
 - **Gmail SMTP** (`SMTP_USER`, `SMTP_PASSWORD` using a Google App Password, `SMTP_HOST=smtp.gmail.com`, `SMTP_PORT=587`) for verification and password reset email
 
 Online card, UPI, and Razorpay payments are not enabled until server-side gateway verification is implemented. Cash on Delivery is the only accepted payment method.
+=======
+# AutoCare
+>>>>>>> 36d894d303854d1c6464f3a249b1cbe769f4d7ee
